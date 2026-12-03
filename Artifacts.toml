@@ -1,0 +1,42 @@
+[[INLACompatGPL]]
+arch = "aarch64"
+git-tree-sha1 = "56ead4871fc8208644fa38a6820c8475b6711e7a"
+os = "macos"
+
+    [[INLACompatGPL.download]]
+    sha256 = "e8db4c14176666e05a3d193f3efa8ec53a5889a21aaa5cf279f98139d5313f09"
+    url = "https://github.com/ecorecipes/INLACompatGPL_jll.jl/releases/download/INLACompatGPL-v0.1.0+0/INLACompatGPL.v0.1.0.aarch64-apple-darwin.tar.gz"
+[[INLACompatGPL]]
+arch = "aarch64"
+git-tree-sha1 = "a3a483e45ab9a008a66cb088ac4a567f055eff03"
+libc = "glibc"
+os = "linux"
+
+    [[INLACompatGPL.download]]
+    sha256 = "ada47990be76ff666ef88f61864763c5c3de4875289007f8f5cd7f60cfea73d2"
+    url = "https://github.com/ecorecipes/INLACompatGPL_jll.jl/releases/download/INLACompatGPL-v0.1.0+0/INLACompatGPL.v0.1.0.aarch64-linux-gnu.tar.gz"
+[[INLACompatGPL]]
+arch = "x86_64"
+git-tree-sha1 = "6e0794bb4c0973e28fccbc0977e94eb6f2f1a803"
+os = "macos"
+
+    [[INLACompatGPL.download]]
+    sha256 = "d8de60e237e564329f09ae468bb15f6c03647bc80a05609ce411ff2732dd7f15"
+    url = "https://github.com/ecorecipes/INLACompatGPL_jll.jl/releases/download/INLACompatGPL-v0.1.0+0/INLACompatGPL.v0.1.0.x86_64-apple-darwin.tar.gz"
+[[INLACompatGPL]]
+arch = "x86_64"
+git-tree-sha1 = "8d9748ba0c4d1d362514de3c0bd162816caf1182"
+libc = "glibc"
+os = "linux"
+
+    [[INLACompatGPL.download]]
+    sha256 = "79d69c9c71af2864c35f377a2a405a299f348fdaa32d4a287610762eaf560b85"
+    url = "https://github.com/ecorecipes/INLACompatGPL_jll.jl/releases/download/INLACompatGPL-v0.1.0+0/INLACompatGPL.v0.1.0.x86_64-linux-gnu.tar.gz"
+[[INLACompatGPL]]
+arch = "x86_64"
+git-tree-sha1 = "f9afe619d174a43aa4945b1f53fd754801cb8f6c"
+os = "windows"
+
+    [[INLACompatGPL.download]]
+    sha256 = "ec97cff539d0bcce100c8787f001c4eca9e7193f6b276b6b1cf27ce08d2b0290"
+    url = "https://github.com/ecorecipes/INLACompatGPL_jll.jl/releases/download/INLACompatGPL-v0.1.0+0/INLACompatGPL.v0.1.0.x86_64-w64-mingw32.tar.gz"
